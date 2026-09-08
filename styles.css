@@ -102,7 +102,7 @@ textarea {
   inset: 0;
 }
 .hero-media {
-  background-image: url("/assets/hero-image.webp");
+  background-image: url("assets/hero-image.webp");
   background-size: cover;
   background-position: center;
 }
@@ -203,7 +203,7 @@ h2 em {
 }
 .portrait-image {
   aspect-ratio: 5/5;
-  background: url("/assets/marci-metzger.webp") center/cover;
+  background: url("assets/marci-metzger.webp") center/cover;
 }
 .portrait-caption {
   position: absolute;
@@ -383,31 +383,31 @@ h2 em {
 .g1 {
   grid-column: span 5;
   grid-row: span 2;
-  background-image: url("/assets/highlight-img-1.webp");
+  background-image: url("assets/highlight-img-1.webp");
 }
 .g2 {
   grid-column: span 3;
-  background-image: url("/assets/highlight-img-2.webp");
+  background-image: url("assets/highlight-img-2.webp");
 }
 .g3 {
   grid-column: span 4;
-  background-image: url("/assets/highlight-img-3.webp");
+  background-image: url("assets/highlight-img-3.webp");
 }
 .g4 {
   grid-column: span 4;
-  background-image: url("/assets/highlight-img-4.webp");
+  background-image: url("assets/highlight-img-4.webp");
 }
 .g5 {
   grid-column: span 4;
-  background-image: url("/assets/highlight-img-5.webp");
+  background-image: url("assets/highlight-img-5.webp");
 }
 .g6 {
   grid-column: span 4;
-  background-image: url("/assets/highlight-img-6.webp");
+  background-image: url("assets/highlight-img-6.webp");
 }
 .g7 {
   grid-column: span 4;
-  background-image: url("/assets/highlight-img-7.webp");
+  background-image: url("assets/highlight-img-7.webp");
 }
 .services {
   background: #fff;
@@ -427,13 +427,13 @@ h2 em {
   background-position: center;
 }
 .s1 {
-  background-image: url("/assets/services-img-1.webp");
+  background-image: url("assets/services-img-1.webp");
 }
 .s2 {
-  background-image: url("/assets/services-img-2.webp");
+  background-image: url("assets/services-img-2.webp");
 }
 .s3 {
-  background-image: url("/assets/services-img-3.webp");
+  background-image: url("assets/services-img-3.webp");
 }
 .service-card > div:last-child {
   padding: 28px;
