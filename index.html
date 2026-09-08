@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Marci Metzger - The Ridge Realty Group. Pahrump Realtor with nearly 3 decades of experience."
+    />
+    <title>Marci Metzger | The Ridge Realty Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="Marci Metzger home">
+          <img
+            src="/assets/logo.webp"
+            alt="Marci Metzger Logo"
+            width="250"
+            height="90"
+          />
+        </a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          style="cursor: pointer"
+        >
+          <img
+            src="/assets/hamburger.svg"
+            alt="Open menu"
+            width="32"
+            height="32"
+          />
+        </button>
+        <nav id="main-nav" class="main-nav">
+          <a href="#hero">Home</a>
+          <a href="#search">Listings</a>
+          <a href="#sell">Let's Move</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a class="nav-cta" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="eyebrow">PAHRUMP REALTOR</p>
+          <h1>Find your place.<br /><em>Make it home.</em></h1>
+          <p class="hero-copy">Marci Metzger — The Ridge Realty Group</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#search">Find Your Dream Home</a>
+            <a class="btn btn-ghost" href="tel:+12069196886"
+              >Call (206) 919-6886</a
+            >
+          </div>
+        </div>
+        <div class="hero-stat">
+          <span>Nearly</span><strong>3 decades</strong
+          ><span>of local real estate experience</span>
+        </div>
+      </section>
+
+      <section class="intro section" id="about">
+        <div class="container intro-grid">
+          <div class="portrait-card">
+            <div class="portrait-image"></div>
+            <div class="portrait-caption">
+              <span>MARCI METZGER</span>
+              <strong>REALTOR FOR NEARLY 3 DECADES</strong>
+            </div>
+          </div>
+          <div class="intro-copy">
+            <p class="eyebrow">LOCAL EXPERIENCE. PERSONAL SERVICE.</p>
+            <h2>Real estate done with <em>purpose.</em></h2>
+            <p>
+              Our team works hard everyday to grow and learn, so that we may
+              continue to excel in our market. Our clients deserve our best,
+              &amp; we want to make sure our best is better every year.
+            </p>
+            <div class="stats">
+              <div><strong>28.5M</strong><span>sales closed in 2021</span></div>
+              <div><strong>90+</strong><span>clients helped in 2021</span></div>
+              <div><strong>30</strong><span>years of experience</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature section" id="sell">
+        <div class="container feature-grid">
+          <article class="feature-card dark">
+            <p class="eyebrow">SELL WITH CONFIDENCE</p>
+            <h2>Get it <em>sold.</em></h2>
+            <h3>Top Residential Sales Last 5 Years</h3>
+            <p>
+              We helped nearly 90 clients in 2021, and closed 28.5 million in
+              sales!
+            </p>
+            <p>
+              Don't just list it... Get it SOLD! We exhaust every avenue to
+              ensure our listings are at the fingertips of every possible buyer,
+              getting you top dollar for your home.
+            </p>
+            <a class="text-link" href="#contact"
+              >Talk to Marci <span>→</span></a
+            >
+          </article>
+
+          <article class="feature-card light">
+            <p class="eyebrow">BUY WITH CLARITY</p>
+            <h2>Guide to <em>buyers.</em></h2>
+            <p>
+              Nobody knows the market like we do. Enjoy having a pro at your
+              service. Market analysis, upgrades lists, contractors on speed
+              dial, &amp; more!
+            </p>
+            <a class="text-link" href="#search"
+              >Start your search <span>→</span></a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="search-section section" id="search">
+        <div class="container">
+          <div class="section-heading centered">
+            <p class="eyebrow">FIND YOUR DREAM HOME</p>
+            <h2>Search <em>listings.</em></h2>
+            <p>
+              Tell us what you're looking for and we'll help narrow the search.
+            </p>
+          </div>
+          <form class="search-box" id="listingSearch">
+            <label
+              >Location<select name="location">
+                <option>Pahrump</option>
+                <option>Las Vegas</option>
+                <option>Henderson</option>
+                <option>Any location</option>
+              </select></label
+            >
+            <label
+              >Type<select name="type">
+                <option>Residential</option>
+                <option>Commercial</option>
+                <option>Investment</option>
+                <option>Any type</option>
+              </select></label
+            >
+            <label
+              >Sort By<select name="sort">
+                <option>Newest</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+              </select></label
+            >
+            <label
+              >Bedrooms<select name="beds">
+                <option>Any</option>
+                <option>1+</option>
+                <option>2+</option>
+                <option>3+</option>
+                <option>4+</option>
+              </select></label
+            >
+            <label
+              >Baths<select name="baths">
+                <option>Any</option>
+                <option>1+</option>
+                <option>2+</option>
+                <option>3+</option>
+              </select></label
+            >
+            <label
+              >Min Price<input name="min" inputmode="numeric" placeholder="$0"
+            /></label>
+            <label
+              >Max Price<input
+                name="max"
+                inputmode="numeric"
+                placeholder="$1,000,000"
+            /></label>
+            <button class="btn btn-primary" type="submit">Search Now</button>
+          </form>
+          <p class="form-note" id="searchNote" role="status"></p>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="container">
+          <div class="section-heading split">
+            <div>
+              <p class="eyebrow">PHOTO GALLERY</p>
+              <h2>Life in <em>Pahrump.</em></h2>
+            </div>
+            <p>
+              A visual taste of the landscapes and properties that make this
+              community home.
+            </p>
+          </div>
+          <div class="gallery-grid">
+            <button
+              class="gallery-item g1"
+              data-title="Pahrump landscape"
+              aria-label="Open Pahrump landscape photo"
+            ></button>
+            <button
+              class="gallery-item g2"
+              data-title="Desert home"
+              aria-label="Open desert home photo"
+            ></button>
+            <button
+              class="gallery-item g3"
+              data-title="Mountain view"
+              aria-label="Open mountain view photo"
+            ></button>
+            <button
+              class="gallery-item g4"
+              data-title="Modern living"
+              aria-label="Open modern living photo"
+            ></button>
+            <button
+              class="gallery-item g5"
+              data-title="Nevada sunset"
+              aria-label="Open Nevada sunset photo"
+            ></button>
+            <button
+              class="gallery-item g6"
+              data-title="Beautiful exterior"
+              aria-label="Open beautiful exterior photo"
+            ></button>
+            <button
+              class="gallery-item g7"
+              data-title="Pahrump community"
+              aria-label="Open Pahrump community photo"
+            ></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-heading centered">
+            <p class="eyebrow">OUR SERVICES</p>
+            <h2>Real estate, <em>done right.</em></h2>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-image s1"></div>
+              <div>
+                <span>01</span>
+                <h3>Real Estate Done Right</h3>
+                <p>
+                  Nervous about your property adventure? Don’t be. Whether
+                  you're getting ready to buy or sell your residence, looking at
+                  investment properties, or just curious about the markets, our
+                  team ensures you get the best experience possible!
+                </p>
+              </div>
+            </article>
+            <article class="service-card">
+              <div class="service-image s2"></div>
+              <div>
+                <span>02</span>
+                <h3>Commercial &amp; Residential</h3>
+                <p>
+                  Large or small, condo or mansion, we can find it and get at
+                  the price that's right. Fixer-uppers? Luxury? We can help with
+                  all of it! We live, work, and play in this community. Happy to
+                  help you find where to put you hard-earned dollars.
+                </p>
+              </div>
+            </article>
+            <article class="service-card">
+              <div class="service-image s3"></div>
+              <div>
+                <span>03</span>
+                <h3>Rely on Expertise</h3>
+                <p>
+                  If you have questions about affordability, credit, and loan
+                  options, trust us to connect you with the right people to get
+                  the answers you need in a timely fashion. We make sure you
+                  feel confident and educated every step of the way.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">CALL OR VISIT</p>
+            <h2>Let's make your next move <em>the right one.</em></h2>
+            <div class="contact-details">
+              <p>
+                <strong>MARCI METZGER - THE RIDGE REALTY GROUP</strong
+                ><br />3190 HW-160, Suite F<br />Pahrump, Nevada 89048, United
+                States
+              </p>
+              <p><a href="tel:+12069196886">(206) 919-6886</a></p>
+              <p>
+                <strong>Office Hours</strong><br />Open daily · 8:00 am – 7:00
+                pm<br />Appointments outside office hours available upon
+                request. Just call!
+              </p>
+            </div>
+            <a class="btn btn-dark" href="tel:+12069196886">Call Now</a>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <h3>Send Message</h3>
+            <label
+              >Name<input
+                required
+                name="name"
+                autocomplete="name"
+                placeholder="Your name"
+            /></label>
+            <label
+              >Email<input
+                required
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+            /></label>
+            <label
+              >Message<textarea
+                required
+                name="message"
+                rows="6"
+                placeholder="How can we help?"
+              ></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send</button>
+            <p class="form-note" id="contactNote" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-wrap">
+        <span
+          >© <span id="year"></span> Marci Metzger · The Ridge Realty
+          Group</span
+        >
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" aria-label="Close gallery">×</button>
+      <div class="lightbox-image" id="lightboxImage"></div>
+      <p id="lightboxTitle"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
